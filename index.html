@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        button {
+padding: 10px;
+border: 3px solid transparent;
+outline: none;
+cursor: pointer;
+}
+
+.button-toggle {
+color: orange;
+background: transparent;
+border: 3px solid orange;
+}
+
+p {
+color: green;
+max-width: 160px;
+}
+
+.p-toggle {
+border-bottom: 3px dotted green;
+}
+
+b {
+color: red;
+background-color: lightblue;
+}
+
+.bold-toggle {
+color: white;
+background-color: black;
+}
+    </style>
+</head>
+    <meta name="viewport" content="width=<p><em>Click the button</em></p>
+, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p><em>Click the button</em></p>
+
+<button>Click Me!</button>
+
+<br>
+
+<p>This is a paragraph text.</p>
+
+<b>This is a bold text.</b>
+
+</body>
+<script>
+let button = document.querySelector("button");
+let paraText = document.querySelector("p");
+let boldText = document.querySelector("b");
+
+// Listen for button click
+button.addEventListener("click", () => {
+button.classList.toggle("button-toggle");
+paraText.classList.toggle("p-toggle");
+boldText.classList.toggle("bold-toggle");
+});
+</script>
+</html>
